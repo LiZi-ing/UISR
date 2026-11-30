@@ -1,0 +1,771 @@
+{
+  "organization": "PUBLIC_PARAMETERIZED_4_1_V1",
+  "common": {
+    "schema_version": 1,
+    "profile": "4.1",
+    "resource_root": "../..",
+    "kernel": "RBF",
+    "variables": [
+      "x0",
+      "x1"
+    ],
+    "variable_units": "UNAUTHENTICATED_SYNTHETIC_COORDINATES",
+    "device": "cuda",
+    "lambda_rel": 1e-06,
+    "chunk_size": 1000000,
+    "convergence": {
+      "minimum": 5,
+      "patience": 3
+    },
+    "mask_resources": [
+      "mask_5",
+      "mask_7"
+    ],
+    "execution_authorization": "APPROVED_FIXED180_MATRIX_AFTER_TWO_RUN_GATE",
+    "data_version": "NEW_SYNTHETIC_V1",
+    "protocol_id": "FIXED_BUDGET_V1",
+    "scientific_approval": "APPROVED_CURRENT_USER_TASK",
+    "selection_protocol": "UISR_SELECTION_B_SCALAR_FAMILY_V1",
+    "search_budget_seconds": 180
+  },
+  "search_seeds": [
+    7,
+    27,
+    47,
+    57,
+    67,
+    77
+  ],
+  "groups": {
+    "F1_LINEAR_S002_R01": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.002
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F1_LINEAR_S002_R01_TRAIN.csv",
+          "sha256": "d7f0dd632eb752f4756c6d9fca86c1bc08dcda4482df1dad4b315e1a76c97d62"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S002_R01_POSTERIOR.npz",
+          "sha256": "d7e0c4b25904c546e8be771800c71eb0fb64dd4ffc21621386f7f53c4b42a62a"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S002_R01_CONFIG.json",
+          "sha256": "3c83a255b43c53a9069ad8a46789e0e91887381acb3b88efb24fadb76903d385"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S002_R01_CERTIFICATE.json",
+          "sha256": "cd1d4be23abde2a22f455c853b15f982110dfa6ede191bd4ff0b51c7f15e4f9f"
+        }
+      }
+    },
+    "F1_LINEAR_S002_R02": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.002
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F1_LINEAR_S002_R02_TRAIN.csv",
+          "sha256": "5a0388b4467aeab6db7b606f84ae2d4c15f5d0359b4205425db3cb530c2df9e4"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S002_R02_POSTERIOR.npz",
+          "sha256": "cb0b94811775de9fc1addd5c0e458789c92c93a732c8d82df0c8929062ded56e"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S002_R02_CONFIG.json",
+          "sha256": "b66edaea9df081baeadc6260d774b0333d048a042192d15db621722a443bc859"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S002_R02_CERTIFICATE.json",
+          "sha256": "27e8480ce40d1bd574302191369129fbf267b0f82e1dbccbe42ec68ee52c4743"
+        }
+      }
+    },
+    "F1_LINEAR_S002_R03": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.002
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F1_LINEAR_S002_R03_TRAIN.csv",
+          "sha256": "7a9b4af98492a924694f3375f6ef7008ed7e0b32ad84129b9195be1b64c8217c"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S002_R03_POSTERIOR.npz",
+          "sha256": "92d2f928740dae2712ff319f351e046c2aba1bcf1c70178b8b40f75bf6dd2818"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S002_R03_CONFIG.json",
+          "sha256": "637c1ad88ad32dcd938025512920b9d0436a8279a16d52d183d4f4e95ac27636"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S002_R03_CERTIFICATE.json",
+          "sha256": "b53e4584e2c41da6d651af0e60012b8bdf1e39c197e6e268cc2e78f0e2ad56e6"
+        }
+      }
+    },
+    "F1_LINEAR_S005_R01": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.005
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F1_LINEAR_S005_R01_TRAIN.csv",
+          "sha256": "b5e1477bdbc74711ef7ebdaed5fc56e97f20eff748b0f9342b7f3426271b9e27"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S005_R01_POSTERIOR.npz",
+          "sha256": "4a3d4df5e50ed1fbcc12726dd68e5b4c00d2231e2c6c3fdde8532db8b7a6c866"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S005_R01_CONFIG.json",
+          "sha256": "f8a6f0fb2ce916a669881cc698337a4b0ce94d6f33efeaedb9db09dc9af4a652"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S005_R01_CERTIFICATE.json",
+          "sha256": "d65e9170866abd9ad1dd14faff999eda19ce841567225247a41f659d556e90d0"
+        }
+      }
+    },
+    "F1_LINEAR_S005_R02": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.005
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F1_LINEAR_S005_R02_TRAIN.csv",
+          "sha256": "974b0620d7a3b8178ea1305d2d68a8df9c62fa52bc883ca8b130c345d5e6313e"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S005_R02_POSTERIOR.npz",
+          "sha256": "c033256f62f0f341e31e3413f27f5ff49e5f364dc6e09fcc7c9318040ce81132"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S005_R02_CONFIG.json",
+          "sha256": "034788fc1a0f44745e6e227394378c3ccdfa91753ae0ad48651e95ac14247dc2"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S005_R02_CERTIFICATE.json",
+          "sha256": "1f5ac70c6acc86b2c86f101c70d7e5c0f09c01493ac39302fc240c8026ba258c"
+        }
+      }
+    },
+    "F1_LINEAR_S005_R03": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.005
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F1_LINEAR_S005_R03_TRAIN.csv",
+          "sha256": "a5b4fc43dd485635dfbd99dc1f8311c435d505d472a163373835affc8d7d8681"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S005_R03_POSTERIOR.npz",
+          "sha256": "c1e9da09618ea16f12b7367e5fe38337f79606461ca282fca6752a37a523d0c1"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S005_R03_CONFIG.json",
+          "sha256": "d3bb8b4a29420813fa8da741600238cf986fa323811ed2126d89c378facabb0a"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S005_R03_CERTIFICATE.json",
+          "sha256": "1f71febb735035d75840363eec5adffbdf989db3ddd35b0cee044e8dedb28c9d"
+        }
+      }
+    },
+    "F1_LINEAR_S010_R01": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.01
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F1_LINEAR_S010_R01_TRAIN.csv",
+          "sha256": "f864ae8bd57ef5757a1f027aef7c34b7c1553e8824b09a1620f1fca83f70dc9a"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S010_R01_POSTERIOR.npz",
+          "sha256": "fb91ebd8bc11137fc8a9895051a276ba67eb43d96fa51b2d16ba8e2352fd668d"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S010_R01_CONFIG.json",
+          "sha256": "04a19812e299940c50ffcb700e6afa1491f4e69ee8cbf89fbcd032a400ad6473"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S010_R01_CERTIFICATE.json",
+          "sha256": "86555ea6f130abd604872bb4c47fb98f1ae3c1dd4bef4db563a2f5e48851b954"
+        }
+      }
+    },
+    "F1_LINEAR_S010_R02": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.01
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F1_LINEAR_S010_R02_TRAIN.csv",
+          "sha256": "8c6a7c7b8f3bb6eb883c13c4b785eef4a84d31c55a3ee1078d2fd1ed39644d6f"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S010_R02_POSTERIOR.npz",
+          "sha256": "46af46358a065d2780cd4c5796460f05c00dc4b4247147ab87325ad0ed6aa7ed"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S010_R02_CONFIG.json",
+          "sha256": "8cb412d35b06c6e67e4108f1a0d3e6605bd33e73007a0b364a5fb538e301e134"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S010_R02_CERTIFICATE.json",
+          "sha256": "601d2c20ecd1b4d095665fce60b5294426c1ef13787515c5bcffa149d6f83fed"
+        }
+      }
+    },
+    "F1_LINEAR_S010_R03": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.01
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F1_LINEAR_S010_R03_TRAIN.csv",
+          "sha256": "eed8dcb9fe94d6e7c2df7ba68c54bfff30a1138657e62ffbdbf7a86c0c5338f3"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S010_R03_POSTERIOR.npz",
+          "sha256": "359292dbf46605b1889d2716f12ec6f86c7a5990743dd6c77d73f56dc6ee9819"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S010_R03_CONFIG.json",
+          "sha256": "f975564ea229f4324a6f966a7dc06f32a4cb2cb413b0a239be7cd203d861fa3e"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F1_LINEAR_S010_R03_CERTIFICATE.json",
+          "sha256": "1e888cb3fb1c20accacc272c7f75661e8ec660eab878b0e926b31c78cc2e3fee"
+        }
+      }
+    },
+    "F2_INTERACTION_S002_R01": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.002
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F2_INTERACTION_S002_R01_TRAIN.csv",
+          "sha256": "6ace85ee651f9ff9a34ab9ba36235f0f59c014a605dd3cb8c1970fe16d1d435f"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S002_R01_POSTERIOR.npz",
+          "sha256": "69a6452070c990b419fe2a4578e907f83cffd87ab61d4ddc5a6bec8869cb60bc"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S002_R01_CONFIG.json",
+          "sha256": "d57a79611c8b78ec820c66a7180a074f481e3109d8dc8a968043c2083699fb07"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S002_R01_CERTIFICATE.json",
+          "sha256": "c254885576c5e7d0e6abb91addf1b7c535cc7efdf2996aaa812e89895918f36a"
+        }
+      }
+    },
+    "F2_INTERACTION_S002_R02": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.002
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F2_INTERACTION_S002_R02_TRAIN.csv",
+          "sha256": "6429526eb050c187c9c06063fb94467593e8e1f2420a94d475c177dea7157ee1"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S002_R02_POSTERIOR.npz",
+          "sha256": "0b8f110ed0c19987e66bcc464fbc2be8e238acc7af8fde187614c9ef13a53c4e"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S002_R02_CONFIG.json",
+          "sha256": "4b559102a727c7ec5ef423a4c15c476c020f1589bc112bbc7bacca870db8b5e0"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S002_R02_CERTIFICATE.json",
+          "sha256": "99a98180cb172a27a1b59105f756a08f2c6953e42e07ada37d0d2e62187989d5"
+        }
+      }
+    },
+    "F2_INTERACTION_S002_R03": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.002
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F2_INTERACTION_S002_R03_TRAIN.csv",
+          "sha256": "d5191f93b815aeb9a6522d8e9688588a5189f95af895d8e96a5f6170110ad50f"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S002_R03_POSTERIOR.npz",
+          "sha256": "0b268d304a5563e57b56af4098a58bc96066019c1ec84a34b6d7dd0a5804856c"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S002_R03_CONFIG.json",
+          "sha256": "1a92750c20335ee9206255d37e13bc68be524042ee0f1d552e89891ab1f99449"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S002_R03_CERTIFICATE.json",
+          "sha256": "f2a17f09cc70c9c13130146673c679dfda79ae058530df59fa02c96e244b1770"
+        }
+      }
+    },
+    "F2_INTERACTION_S005_R01": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.005
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F2_INTERACTION_S005_R01_TRAIN.csv",
+          "sha256": "f4fc1757c4f740d5099b1c284a0140d5f058e179cc93d94af8541e2358dd8e0a"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S005_R01_POSTERIOR.npz",
+          "sha256": "71be2c8e6591f85b697195ff08a8d15e72a79be716b7cedf3a642b390c02095a"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S005_R01_CONFIG.json",
+          "sha256": "a6f68582af49ed5c5466a8362fd2e96dd70bf40a39e76e1c3381f413cb87440b"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S005_R01_CERTIFICATE.json",
+          "sha256": "7de60698c20f241d4410c68e1dd9f97d507df8f01de415d2b1c11d2c89e263ae"
+        }
+      }
+    },
+    "F2_INTERACTION_S005_R02": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.005
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F2_INTERACTION_S005_R02_TRAIN.csv",
+          "sha256": "36f26189b8a20d141df4132c0c865910b0d3b7d613792a7d2fbbc6e22a4ea39e"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S005_R02_POSTERIOR.npz",
+          "sha256": "85565cfb8aa4a95aebdd3c61182d6da0f3a37daeda809f2c826ae4cb4414239a"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S005_R02_CONFIG.json",
+          "sha256": "ead6f168149164ffed1183bf6768ce4fbbd22ad503950dfb5ad5cc211747658a"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S005_R02_CERTIFICATE.json",
+          "sha256": "28970f84db0d4c0db216ec694e93757a3098c94114348069d6564a4bcf6c1e70"
+        }
+      }
+    },
+    "F2_INTERACTION_S005_R03": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.005
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F2_INTERACTION_S005_R03_TRAIN.csv",
+          "sha256": "d9742608f43158e5cc83a6d6e2cd3fe10704a759aec08274fbdbbb4a0e9e268a"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S005_R03_POSTERIOR.npz",
+          "sha256": "1bae574e6986a641ce9d73de5519822a0482f03c06b0f9c8d239090fa8fcf3cd"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S005_R03_CONFIG.json",
+          "sha256": "5c53b0817f98eb6f008f7e5987aa5ab46c6b2c897774952d0a017d8898272f96"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S005_R03_CERTIFICATE.json",
+          "sha256": "3f5b1543f58ae752c9f4dfb79cf2092b59d0ee8635e2a7990c60e1d6d3b0617c"
+        }
+      }
+    },
+    "F2_INTERACTION_S010_R01": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.01
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F2_INTERACTION_S010_R01_TRAIN.csv",
+          "sha256": "2cdf407903d36f2fb060cf2d0b7daa0fc7b0beff00eb20eaa3e17f8792606927"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S010_R01_POSTERIOR.npz",
+          "sha256": "f5d45f1e0fa958cd76486000e57f4a648c37db3fb69ca1d93d6f2d783597d6c4"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S010_R01_CONFIG.json",
+          "sha256": "4f7eabf06763568de2ae215bca26a55d123c1efd052a71589c24ff7f55e12299"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S010_R01_CERTIFICATE.json",
+          "sha256": "bbd9878879f53a2f25ab5376ff0d3267224627ec3382020b48db3f0aaea74a26"
+        }
+      }
+    },
+    "F2_INTERACTION_S010_R02": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.01
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F2_INTERACTION_S010_R02_TRAIN.csv",
+          "sha256": "699882e0a86eb8344448dd6e2b9edfbe2c3a5164aea82139ac497c3fcd1e453e"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S010_R02_POSTERIOR.npz",
+          "sha256": "18cf0fd17e20ef5a5dfc91034d6df42f47a9f9028230fc856dcc0fcce16cb4ea"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S010_R02_CONFIG.json",
+          "sha256": "33dcd9b4957c6ac1427d6473d86f1c459a69917e830994a58b2c1603ee3e97df"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S010_R02_CERTIFICATE.json",
+          "sha256": "743907f530b98c19b960bff682be19eaf48bd110463ac38ceb24efc1a1f48a56"
+        }
+      }
+    },
+    "F2_INTERACTION_S010_R03": {
+      "noise": {
+        "mode": "known_homoscedastic",
+        "sigma": 0.01
+      },
+      "resources": {
+        "stages": {
+          "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+          "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+        },
+        "token_config": {
+          "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+          "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+        },
+        "mask_5": {
+          "path": "data/section_4_1/resources/shared/3_5_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "a1aab1b220b8faaa567f2e416f537289fe86890fe94a389c878d31c7ef0e36b0"
+        },
+        "mask_7": {
+          "path": "data/section_4_1/resources/shared/3_7_[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log]_mask.npy",
+          "sha256": "8f37b5bf2e0a3a92de103a941274fdf7679308139dcc4b4a03c690d70240d3f7"
+        },
+        "train": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F2_INTERACTION_S010_R03_TRAIN.csv",
+          "sha256": "744055a73bbf687f467b5a74a503ff21cd7d1ce8576b7968e6a0b9b7aae60e69"
+        },
+        "posterior": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S010_R03_POSTERIOR.npz",
+          "sha256": "a6c748e370b4071d2a91e8b29c4d83f0d5709b699eab568c1ed59058f788c891"
+        },
+        "gp_config": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S010_R03_CONFIG.json",
+          "sha256": "d2a434c4e469d4cd5b31b6cf5b288fe56128d7949a7d92e3c2ed90a21b1b3dfe"
+        },
+        "gp_certificate": {
+          "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/gp/F2_INTERACTION_S010_R03_CERTIFICATE.json",
+          "sha256": "d52e70fa0c87d6ce86ee8ab80000d242e97c28094f5df05740c17096081718aa"
+        }
+      }
+    }
+  },
+  "tests": {
+    "F1_LINEAR": {
+      "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F1_LINEAR_TEST50.csv",
+      "sha256": "9bbc54e233ac4a058da123f8fcf982c847f8957a706937002e7877ad50321d7d"
+    },
+    "F2_INTERACTION": {
+      "path": "experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/data/F2_INTERACTION_TEST50.csv",
+      "sha256": "9d296cb22f31f11b0d8394b4c6844f2c08b048998c42558a26ca5bd5c5cb2a5b"
+    }
+  }
+}

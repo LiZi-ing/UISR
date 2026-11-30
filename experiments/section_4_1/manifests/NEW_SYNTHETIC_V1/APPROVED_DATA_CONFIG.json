@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "generator_version": "UISR_SYNTHETIC_GENERATOR_1",
+  "scope": "FORMAL_DATA",
+  "approved": true,
+  "input_design": {
+    "Train": {
+      "path": "data/source_provenance/source/four_laws/TRAIN_INPUTS.csv",
+      "sha256": "e026715f462abc4a5acd07968df8bc91f3adcdaa1819f55579a03b291a043241"
+    },
+    "Test": {
+      "path": "data/source_provenance/source/four_laws/TEST_INPUTS.csv",
+      "sha256": "3034b9790a20c971358e942602214785e1b85be40a055f269bb79b81143709ea"
+    }
+  },
+  "data_seed": 2026110901,
+  "search_seeds": [
+    7,
+    27,
+    47,
+    57,
+    67,
+    77
+  ],
+  "sigmas": [
+    0.002,
+    0.005,
+    0.01
+  ],
+  "replicates": [
+    "R01",
+    "R02",
+    "R03"
+  ],
+  "noise_pairing": "SHARED_STANDARD_NORMAL_BY_REPLICATE_ACROSS_TRUTH_AND_SIGMA"
+}

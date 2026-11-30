@@ -1,0 +1,41 @@
+include LICENSE
+include THIRD_PARTY_NOTICES.md
+include pyproject.toml
+include README.md
+recursive-include uisr *.py *.yaml *.npy
+recursive-include pse_streaming *.py
+recursive-include model *.py
+recursive-include utils *.py
+include configs/dependencies/package02-runtime-candidate-lock.txt
+include configs/dependencies/package02-build-tools-lock.txt
+prune archive
+prune diagnostics
+prune data
+prune datasets
+prune experiments
+prune R04_0_INTEGRATION_AUDIT
+prune R04_1_CONTRACT_FREEZE
+prune .validation_envs
+prune .venv
+prune .runtime
+prune baselines
+prune SRBenchRegressor
+prune assets
+prune benchmark
+prune dr_mask
+global-exclude *.pyc
+global-exclude __pycache__
+
+recursive-include experiments/section_4_1/runners *.py
+
+include configs/user_config.json
+include configs/section_4_1/SYNTHETIC_PUBLIC.json
+include configs/section_4_2/MATERIAL_PUBLIC.json
+
+prune .idea
+prune runs
+prune build
+prune dist
+prune .pytest_cache
+global-exclude *.pyo
+exclude uisr_synthetic_train.csv

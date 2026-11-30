@@ -1,0 +1,572 @@
+{
+  "generator_version": "UISR_SYNTHETIC_GENERATOR_1",
+  "generator_source_sha256": "cd2e39b0eb8502d10da7597bc72521c99b85efbaf856a5e000e63401859f17fe",
+  "config": {
+    "schema_version": 1,
+    "generator_version": "UISR_SYNTHETIC_GENERATOR_1",
+    "scope": "FORMAL_DATA",
+    "approved": true,
+    "input_design": {
+      "Train": {
+        "path": "data/source_provenance/source/four_laws/TRAIN_INPUTS.csv",
+        "sha256": "e026715f462abc4a5acd07968df8bc91f3adcdaa1819f55579a03b291a043241"
+      },
+      "Test": {
+        "path": "data/source_provenance/source/four_laws/TEST_INPUTS.csv",
+        "sha256": "3034b9790a20c971358e942602214785e1b85be40a055f269bb79b81143709ea"
+      }
+    },
+    "data_seed": 2026110901,
+    "search_seeds": [
+      7,
+      27,
+      47,
+      57,
+      67,
+      77
+    ],
+    "sigmas": [
+      0.002,
+      0.005,
+      0.01
+    ],
+    "replicates": [
+      "R01",
+      "R02",
+      "R03"
+    ],
+    "noise_pairing": "SHARED_STANDARD_NORMAL_BY_REPLICATE_ACROSS_TRUTH_AND_SIGMA"
+  },
+  "configuration_sha256": "ffd9ee98df02563fe035362188d9f01c35be8536196413ed16150443c2d80910",
+  "numpy_version": "1.22.3",
+  "source": "DERIVED_FROM_APPROVED_TRUTH_V1",
+  "scope": "FORMAL_DATA",
+  "approval": true,
+  "data_seed": 2026110901,
+  "search_seeds_not_used_for_generation": [
+    7,
+    27,
+    47,
+    57,
+    67,
+    77
+  ],
+  "input_sha": {
+    "Train": "e026715f462abc4a5acd07968df8bc91f3adcdaa1819f55579a03b291a043241",
+    "Test": "3034b9790a20c971358e942602214785e1b85be40a055f269bb79b81143709ea"
+  },
+  "RNG_states": [
+    {
+      "replicate": "R01",
+      "spawn_key": [
+        0
+      ],
+      "before": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 227355804391796712615060532556060986021,
+          "inc": 189322101292272305069775518677208571201
+        },
+        "has_uint32": 0,
+        "uinteger": 0
+      },
+      "after": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 185613384589396216776849295083909906071,
+          "inc": 189322101292272305069775518677208571201
+        },
+        "has_uint32": 0,
+        "uinteger": 0
+      }
+    },
+    {
+      "replicate": "R02",
+      "spawn_key": [
+        1
+      ],
+      "before": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 281599073340602830565646114020543688381,
+          "inc": 145509606718431986051910341375034955161
+        },
+        "has_uint32": 0,
+        "uinteger": 0
+      },
+      "after": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 232304922299116354785915815185779771615,
+          "inc": 145509606718431986051910341375034955161
+        },
+        "has_uint32": 0,
+        "uinteger": 0
+      }
+    },
+    {
+      "replicate": "R03",
+      "spawn_key": [
+        2
+      ],
+      "before": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 288501020497496418155356690907727151755,
+          "inc": 332672336042084796044532518930317393415
+        },
+        "has_uint32": 0,
+        "uinteger": 0
+      },
+      "after": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 157111118255908081096602140943549606889,
+          "inc": 332672336042084796044532518930317393415
+        },
+        "has_uint32": 0,
+        "uinteger": 0
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "path": "F1_LINEAR_TRAIN_TRUTH.csv",
+      "sha256": "0c7624d30f477946315ec11a79730016dd4d8083db54fa0f69b2340b2a02212b",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y_true"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_TEST50.csv",
+      "sha256": "9bbc54e233ac4a058da123f8fcf982c847f8957a706937002e7877ad50321d7d",
+      "rows": 50,
+      "columns": [
+        "x0",
+        "x1",
+        "y"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S002_R01_TRAIN.csv",
+      "sha256": "d7f0dd632eb752f4756c6d9fca86c1bc08dcda4482df1dad4b315e1a76c97d62",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S002_R01_NOISE.csv",
+      "sha256": "dde00c50b9b46b9da2093bf9b74971fbf9bd5e11932b2d5565af7b9e7b588c1a",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S002_R02_TRAIN.csv",
+      "sha256": "5a0388b4467aeab6db7b606f84ae2d4c15f5d0359b4205425db3cb530c2df9e4",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S002_R02_NOISE.csv",
+      "sha256": "d49451fc11d22adcb53cf58cf563ed460bb0e689a9f1ccb2035defa76836abd8",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S002_R03_TRAIN.csv",
+      "sha256": "7a9b4af98492a924694f3375f6ef7008ed7e0b32ad84129b9195be1b64c8217c",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S002_R03_NOISE.csv",
+      "sha256": "c3f59bbbc9b63b83e695e33538a881803657985002860fe3d08e43f8b59aa60b",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S005_R01_TRAIN.csv",
+      "sha256": "b5e1477bdbc74711ef7ebdaed5fc56e97f20eff748b0f9342b7f3426271b9e27",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S005_R01_NOISE.csv",
+      "sha256": "a03b64d81b8f8779116f34412e4e2240294b10562bf7a74399c383a8d5ed7da9",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S005_R02_TRAIN.csv",
+      "sha256": "974b0620d7a3b8178ea1305d2d68a8df9c62fa52bc883ca8b130c345d5e6313e",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S005_R02_NOISE.csv",
+      "sha256": "5f452a3d4d0c7bc72f1789143bb813e9b055ada8b0c4e5a9d47191d49a895c52",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S005_R03_TRAIN.csv",
+      "sha256": "a5b4fc43dd485635dfbd99dc1f8311c435d505d472a163373835affc8d7d8681",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S005_R03_NOISE.csv",
+      "sha256": "04d11ff223ac65d7d332572cc50d74936d45ae745f7b2a3bff1a4261e9d07851",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S010_R01_TRAIN.csv",
+      "sha256": "f864ae8bd57ef5757a1f027aef7c34b7c1553e8824b09a1620f1fca83f70dc9a",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S010_R01_NOISE.csv",
+      "sha256": "fe6873f83fc255bdf065c4e71bcb3a13e27fa1aefaa36db00aa77246bb6801a7",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S010_R02_TRAIN.csv",
+      "sha256": "8c6a7c7b8f3bb6eb883c13c4b785eef4a84d31c55a3ee1078d2fd1ed39644d6f",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S010_R02_NOISE.csv",
+      "sha256": "30fa1dd1fbd60b318f6dd07384ee45dfd4a32a57f6062f57055d506b74e9bd93",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S010_R03_TRAIN.csv",
+      "sha256": "eed8dcb9fe94d6e7c2df7ba68c54bfff30a1138657e62ffbdbf7a86c0c5338f3",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F1_LINEAR_S010_R03_NOISE.csv",
+      "sha256": "66cc24dea0aa3862b02e2870d0c505eb054981acfc6ae17b4533146488b2ec2e",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_TRAIN_TRUTH.csv",
+      "sha256": "e9bed2d7473ddc4fd0e30c91010de914d0075611eba405d26c9e014a0617e205",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y_true"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_TEST50.csv",
+      "sha256": "9d296cb22f31f11b0d8394b4c6844f2c08b048998c42558a26ca5bd5c5cb2a5b",
+      "rows": 50,
+      "columns": [
+        "x0",
+        "x1",
+        "y"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S002_R01_TRAIN.csv",
+      "sha256": "6ace85ee651f9ff9a34ab9ba36235f0f59c014a605dd3cb8c1970fe16d1d435f",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S002_R01_NOISE.csv",
+      "sha256": "1d0c117b2809be4ca57927e3ee17496f6404cb2a42a18b0e8b318022be267172",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S002_R02_TRAIN.csv",
+      "sha256": "6429526eb050c187c9c06063fb94467593e8e1f2420a94d475c177dea7157ee1",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S002_R02_NOISE.csv",
+      "sha256": "c1f38c7dbe6a8df4e28ef2fee1c7ddb40e506a84099bde73d0ef059ad61f4c3f",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S002_R03_TRAIN.csv",
+      "sha256": "d5191f93b815aeb9a6522d8e9688588a5189f95af895d8e96a5f6170110ad50f",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S002_R03_NOISE.csv",
+      "sha256": "a496b2a9f9aef5970832ea686a6cf1179ea30559d6d5578aed2f16e3a46739cc",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S005_R01_TRAIN.csv",
+      "sha256": "f4fc1757c4f740d5099b1c284a0140d5f058e179cc93d94af8541e2358dd8e0a",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S005_R01_NOISE.csv",
+      "sha256": "3a978f8b4db0f660a3c4d0d8cb6f8c060e796e4d59031d6c785209bba5a0cf5e",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S005_R02_TRAIN.csv",
+      "sha256": "36f26189b8a20d141df4132c0c865910b0d3b7d613792a7d2fbbc6e22a4ea39e",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S005_R02_NOISE.csv",
+      "sha256": "7b6f2f14df107d03eb07a27cdd33f59a2a2758e5b7e05f630d78bdc057c96cdd",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S005_R03_TRAIN.csv",
+      "sha256": "d9742608f43158e5cc83a6d6e2cd3fe10704a759aec08274fbdbbb4a0e9e268a",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S005_R03_NOISE.csv",
+      "sha256": "27fa89090bb343438431b8892511a3a8deed209178dcfa6b02a157b706012e50",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S010_R01_TRAIN.csv",
+      "sha256": "2cdf407903d36f2fb060cf2d0b7daa0fc7b0beff00eb20eaa3e17f8792606927",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S010_R01_NOISE.csv",
+      "sha256": "b28deb8b10751c18600b011b72d1ac7b0dd62ca463ec51c444e7c1847da3338e",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S010_R02_TRAIN.csv",
+      "sha256": "699882e0a86eb8344448dd6e2b9edfbe2c3a5164aea82139ac497c3fcd1e453e",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S010_R02_NOISE.csv",
+      "sha256": "1ef71e69f9053e2b4e3ac681cd3385d32a1bf68f7d951a948f0a417c2cc07baa",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S010_R03_TRAIN.csv",
+      "sha256": "744055a73bbf687f467b5a74a503ff21cd7d1ce8576b7968e6a0b9b7aae60e69",
+      "rows": 30,
+      "columns": [
+        "x0",
+        "x1",
+        "y",
+        "u"
+      ]
+    },
+    {
+      "path": "F2_INTERACTION_S010_R03_NOISE.csv",
+      "sha256": "511b2009f0d85f8ad7b9a26fe2e93fa8389ab46821606704db6c84329680478e",
+      "rows": 30,
+      "columns": [
+        "row",
+        "y_true",
+        "standard_normal",
+        "observation_noise"
+      ]
+    }
+  ],
+  "Test_noise": false,
+  "normalization": "None: original raw fixed input coordinates"
+}

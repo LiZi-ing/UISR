@@ -1,0 +1,111 @@
+{
+  "profile": "USER",
+  "repository": "..",
+  "data": {
+    "train": "data/experimental/Cr2O3/train.csv",
+    "validation":"data/experimental/Cr2O3/validation.csv",
+    "test": null,
+    "inputs": [
+      "T_mN",
+      "v_mm_s"
+    ],
+    "target": "mu_target",
+    "uncertainty": "u_mu",
+    "normalization": "train_median"
+  },
+  "output": "runs/cr2o3",
+  "seed": 7,
+  "search_seconds": 900,
+  "device": "cuda",
+  "precision": {
+    "posterior": "float64",
+    "dm2": "float64",
+    "psrn": "float32"
+  },
+  "gp": {
+    "kernel": "MATERN32",
+    "variance": 0.1,
+    "length_scales": [
+      1.0,
+      1.0
+    ],
+    "normalization": "train_standard",
+    "jitter": 0.0,
+    "query": "train"
+  },
+  "gp_search": {
+    "epoch": 10,
+    "pops": 50,
+    "tournsize": 10,
+    "max_height": 10,
+    "max_const": 5,
+    "cxpb": 0.1,
+    "mutpb": 0.5,
+    "times": 20,
+    "hof_size": 20,
+    "token_discount": 0.99,
+    "reward_end_threshold": 1e-05,
+    "has_const": true,
+    "const_optimize": false
+  },
+  "psrn": {
+    "operators": [
+      "Add",
+      "Sub",
+      "Mul",
+      "Div",
+      "Pow2",
+      "Sqrt",
+      "Log",
+      "Exp"
+    ],
+    "layers": 3,
+    "stages": [
+      {
+        "slots": 5,
+        "seconds": 5
+      },
+      {
+        "slots": 7,
+        "seconds": 900
+      },
+      {
+        "slots": 7,
+        "seconds": 900
+      },
+      {
+        "slots": 7,
+        "seconds": 900
+      },
+      {
+        "slots": 7,
+        "seconds": 900
+      },
+      {
+        "slots": 7,
+        "seconds": 900
+      },
+      {
+        "slots": 7,
+        "seconds": 900
+      },
+      {
+        "slots": 7,
+        "seconds": 900
+      },
+      {
+        "slots": 7,
+        "seconds": 900
+      }
+    ],
+    "top_k": 30,
+    "chunk_size": 1000000,
+    "n_down_sample": 20
+  },
+  "convergence": {
+    "minimum": 5,
+    "patience": 3
+  },
+  "lambda_rel": 0.0,
+  "selection_protocol": "UISR_SELECTION_B_SCALAR_FAMILY_V1"
+}

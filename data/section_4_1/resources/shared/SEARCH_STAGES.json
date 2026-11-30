@@ -1,0 +1,32 @@
+{
+  "default": {
+    "operators": [
+      "Add",
+      "Mul",
+      "SemiSub",
+      "SemiDiv",
+      "Identity",
+      "Sin",
+      "Cos",
+      "Exp",
+      "Log"
+    ],
+    "time_limit": 900,
+    "n_psrn_inputs": 7,
+    "n_sample_variables": 2
+  },
+  "stages": [
+    {
+      "time_limit": 5,
+      "n_psrn_inputs": 5
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ]
+}

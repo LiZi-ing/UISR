@@ -1,0 +1,31 @@
+{
+  "group": "F1_LINEAR_S005_R02",
+  "status": "PASS",
+  "mean_max_abs_error": 2.8421709430404007e-13,
+  "mean_relative_infinity_error": 8.974802519575042e-13,
+  "covariance_max_abs_error": 5.551115123125783e-16,
+  "covariance_relative_infinity_error": 4.106579260660261e-11,
+  "covariance_symmetry_error": 0.0,
+  "min_eigenvalue": -5.582767145877284e-16,
+  "Cholesky": "PASS",
+  "actual_kernel_type": "RBF",
+  "full_covariance_compared": true,
+  "run_id": "NEW_SYNTHETIC_V1__F1_LINEAR_S005_R02_GP",
+  "Train_SHA256": "974b0620d7a3b8178ea1305d2d68a8df9c62fa52bc883ca8b130c345d5e6313e",
+  "config_sha256": "21e77a111413222ce25c831cab2078150a630368bdd906e332c23a6c893b39fc",
+  "output_SHA256": "c033256f62f0f341e31e3413f27f5ff49e5f364dc6e09fcc7c9318040ce81132",
+  "tolerances": {
+    "mean_atol": 1e-08,
+    "mean_rtol": 1e-08,
+    "covariance_atol": 1e-10,
+    "covariance_rtol": 1e-07,
+    "symmetry_atol": 1e-12,
+    "min_eigenvalue_atol": 1e-10
+  },
+  "actual_calls": {
+    "GPPosterior_fit": 1,
+    "reference_sklearn_fit": 1,
+    "hyperparameter_optimization": 0
+  },
+  "source": "NEW_SYNTHETIC_V1_NEW_TRAIN_GP_VALIDATION"
+}

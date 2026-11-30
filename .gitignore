@@ -1,0 +1,90 @@
+**/__pycache__/**
+**checkpoint**
+**/.ipynb_checkpoints/*
+**/results/
+*results.csv
+notebooks/*
+*.pyc
+model.pt
+log/*
+
+# Isolated PACKAGE-02 validation/build environments; never scientific .venv.
+.validation_envs/
+.build-env-package02/
+dist/
+build/
+*.egg-info/
+
+# Local recoverable research archives and new cleanup environments.
+/archive/
+/diagnostics/
+.cleanup_envs/
+# Only the exact synthetic runtime inputs and fixed-kernel provenance below
+# are eligible; historical Train/posterior copies remain local.
+/data/section_4_1/resources/*
+!/data/section_4_1/resources/shared/
+/data/section_4_1/resources/shared/*
+!/data/section_4_1/resources/shared/SEARCH_STAGES.json
+!/data/section_4_1/resources/shared/token_generator_config.yaml
+!/data/section_4_1/resources/shared/3_[57]_\[Add_Mul_SemiSub_SemiDiv_Identity_Sin_Cos_Exp_Log\]_mask.npy
+!/data/section_4_1/resources/gp_config/
+/data/section_4_1/resources/gp_config/*
+!/data/section_4_1/resources/gp_config/F1_LINEAR_S00[25]_R0[123]_SEED007_UISR.json
+!/data/section_4_1/resources/gp_config/F1_LINEAR_S010_R0[123]_SEED007_UISR.json
+!/data/section_4_1/resources/gp_config/F2_INTERACTION_S00[25]_R0[123]_SEED007_UISR.json
+!/data/section_4_1/resources/gp_config/F2_INTERACTION_S010_R0[123]_SEED007_UISR.json
+
+# Local-only scientific runtime; retained in place.
+/.runtime/
+/.venv/
+/.idea/
+
+# TASK02: all historical results stay local, including the former workbook exception.
+/experiments/section_4_1/results/
+/experiments/section_4_1/reports/
+/experiments/section_4_1/manifests/**/SOURCE_SNAPSHOT.zip
+/experiments/section_4_1/manifests/NEW_SYNTHETIC_V1/AST_TIMING_EXECUTION_SNAPSHOT.zip
+
+# Private material observations, condition Train data and GP posteriors.
+# Only the two data-independent eight-operator masks are release candidates.
+/experiments/section_4_2/data/
+/experiments/section_4_2/results/
+/experiments/section_4_2/reports/
+/data/section_4_2/*
+!/data/section_4_2/resources/
+/data/section_4_2/resources/*
+!/data/section_4_2/resources/eightops_v3/
+/data/section_4_2/resources/eightops_v3/*
+!/data/section_4_2/resources/eightops_v3/3_[57]_\[Add_Sub_Mul_Div_Pow2_Sqrt_Log_Exp\]_mask.npy
+/configs/section_4_2/MATERIAL_PROTOCOL.json
+/configs/section_4_2/STATUS.md
+/experiments/section_4_2/*.csv
+/experiments/section_4_2/*.xlsx
+/experiments/section_4_2/UISR_SECTION_4_2_COMPLETE_SUPPORT*.md
+/experiments/**/FIG*_DATA.*
+/experiments/**/FIG*_PLOT_DATA.*
+/data/emps_raw/
+
+# Databases and transaction files must never enter the public payload.
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+**/credentials.json
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+
+/runs/
+**/__pycache__/
+*.pyo
+**/.pytest_cache/
+/uisr_synthetic_train.csv

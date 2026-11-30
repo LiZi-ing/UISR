@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "profile": "4.2",
+  "kernel": "Matern32",
+  "noise": {
+    "mode": "known_heteroscedastic",
+    "column": "u_mu"
+  },
+  "variables": [
+    "x0",
+    "x1"
+  ],
+  "device": "cuda",
+  "lambda_rel": 0,
+  "chunk_size": 1000000,
+  "convergence": {
+    "minimum": 5,
+    "patience": 3
+  },
+  "candidate_coordinates": "TRAIN_MEDIAN_NORMALIZED",
+  "selection_protocol": "UISR_SELECTION_B_SCALAR_FAMILY_V1",
+  "search_budget_seconds": 900,
+  "stopping_rule": {
+    "minimum_completed_cycles": 5,
+    "patience_cycles": 3,
+    "require_completed_feedback": true
+  },
+  "budget_policy": "FIXED_BUDGET_V1",
+  "bic_admission": "COMPLETE_COMMITTED_POOL",
+  "material_gp_tokens": [
+    "Add",
+    "Sub",
+    "Mul",
+    "Div",
+    "N2",
+    "Sqrt",
+    "Log",
+    "Exp"
+  ],
+  "material_stage_operators": [
+    "Add",
+    "Sub",
+    "Mul",
+    "Div",
+    "Pow2",
+    "Sqrt",
+    "Log",
+    "Exp"
+  ],
+  "operator_contract_id": "MATERIAL_EIGHTOPS_V3",
+  "operator_resource_status": "VERIFIED_EIGHTOPS_MASKS",
+  "mask_resources": [
+    "mask_5",
+    "mask_7"
+  ],
+  "protocol_id": "UISR_MATERIAL_USER_DATA_V1",
+  "parent_scientific_protocol": "MATERIAL_V1_FORMAL_EIGHTOPS_900S",
+  "parent_protocol_SHA256": "97a19dff4be8446b4003f1998f4a709afa73c28c0e437a979a9124b2b7bc29bb",
+  "status": "PUBLIC_TEMPLATE_REQUIRES_USER_DATA",
+  "resources": {
+    "stages": {
+      "path": "data/section_4_1/resources/shared/SEARCH_STAGES.json",
+      "sha256": "5383044102be7766929517ab9ccdfb81f76842401355004a33a473426c1dfc61"
+    },
+    "token_config": {
+      "path": "data/section_4_1/resources/shared/token_generator_config.yaml",
+      "sha256": "b6baf886f99cc4cded884d49142cc81879faf9323badf2ee22df0fc05cab3b22"
+    },
+    "mask_5": {
+      "path": "data/section_4_2/resources/eightops_v3/3_5_[Add_Sub_Mul_Div_Pow2_Sqrt_Log_Exp]_mask.npy",
+      "sha256": "0823ce0fce777014acecdf67bf5844627f11260ac7d1a1dde880d150cce1d174"
+    },
+    "mask_7": {
+      "path": "data/section_4_2/resources/eightops_v3/3_7_[Add_Sub_Mul_Div_Pow2_Sqrt_Log_Exp]_mask.npy",
+      "sha256": "6c1633a59f1f5706b7271ffa8280936594855b862ff6b82eb97b0b040627ee79"
+    }
+  },
+  "search_seeds": [
+    7,
+    27,
+    47,
+    57,
+    67
+  ],
+  "extension_search_seeds": [
+    87,
+    107,
+    127
+  ],
+  "data_seed": 2026111601,
+  "numerical_precision": {
+    "posterior_digits": 80,
+    "reference_digits": 110,
+    "float64_DM2_cast": false
+  },
+  "distance_metadata": {
+    "actual_lambda": "0.0",
+    "backward_error_tolerance": 1e-13,
+    "relative_distance_tolerance": 1e-06,
+    "constant_semantics": "AST exact integers / exact binary64 float literals; no AST simplification"
+  },
+  "gp_training": {
+    "implementation": "uisr.posterior.gp_posterior.material_condition_posterior",
+    "kernel": "ConstantKernel*Matern(nu=1.5), ARD",
+    "amplitude_initial": "max(var(Train.y),1e-3)",
+    "amplitude_bounds": [
+      1e-06,
+      1000.0
+    ],
+    "length_scale_initial": [
+      1.0,
+      1.0
+    ],
+    "length_scale_bounds": [
+      0.01,
+      1000.0
+    ],
+    "optimizer": "fmin_l_bfgs_b",
+    "n_restarts_optimizer": 0,
+    "normalize_y": false,
+    "noise_variance": "per-row u_mu**2",
+    "normalization": "Train medians, then Train-only StandardScaler for GP; expressions use median-normalized coordinates",
+    "query": "condition Train input rows in saved order",
+    "scope": "New user data use the existing approved condition GP generator; historical paper Full posteriors are neither distributed nor reconstructed"
+  },
+  "stage_contract": {
+    "layers": 3,
+    "stages": 9,
+    "slots": [
+      5,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "top_k": 30,
+    "n_down_sample": 20
+  },
+  "data_contract": {
+    "columns": [
+      "T_mN",
+      "v_mm_s",
+      "mu_target",
+      "u_mu"
+    ],
+    "units": [
+      "mN",
+      "mm/s",
+      "dimensionless",
+      "standard uncertainty"
+    ],
+    "source": "User-supplied lawful Train, optional independent Validation; no Test input",
+    "source_row_identity": "source CSV SHA256::row::<zero-based index>"
+  },
+  "conditions": {
+    "FULL": "Unmodified Train",
+    "SAMPLE40": "floor(.4*N), velocity-stratified largest remainder, within-level paired permutation",
+    "SAMPLE70": "floor(.7*N), extend SAMPLE40 quotas using remaining counts, nested prefixes",
+    "NOISE050": 0.5,
+    "NOISE100": 1.0,
+    "NOISE200": 2.0,
+    "noise_rule": "y_new=y_original+k*u_original*z; u_combined=sqrt(u_original**2+(k*u_original)**2), independent added zero-mean Gaussian noise",
+    "paired_noise_rng": "PCG64(SeedSequence([2026111601,data_index,1]))",
+    "sampling_rng": "PCG64(SeedSequence([2026111601,data_index,0]))",
+    "preserve_source_order": true,
+    "data_index": "0 for Cr2O3, 1 for PU; user explicitly assigns one fixed index to their own dataset",
+    "source_uncertainty_recorded_separately": true
+  },
+  "statistics": {
+    "structure_grouping": "Researcher-confirmed only; fixed constants, exponents and domains preserved",
+    "representative": [
+      "highest confirmed structure frequency",
+      "lowest Validation RMSE",
+      "lexicographic run_id"
+    ],
+    "unreviewed": "No automatic representative selection",
+    "planned_denominator": 5,
+    "failures_and_unknown": "Remain in planned denominator; never silently discarded",
+    "two_variable_dependency": "Researcher confirms nontrivial domain-valid dependence; no string-based certification",
+    "Test": "Not accepted by this single-run user-data entry; evaluate only after representative is locked"
+  }
+}

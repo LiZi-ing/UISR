@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools==75.8.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uisr-research"
+version = "1.0.0"
+description = "Uncertainty-integrated symbolic regression"
+authors = [{name = "Ziting Li"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+  "torch==2.7.1", "sympy==1.13.3", "symengine==0.11.0",
+  "numpy==1.22.3", "scipy==1.10.1", "numba==0.58.1", "deap==1.3.3",
+  "pandas==1.5.3", "PyYAML==6.0.1", "scikit-learn==1.3.0", "tqdm==4.65.0",
+  "mpmath==1.3.0"
+]
+
+[project.scripts]
+uisr = "uisr.cli:main"
+
+[tool.setuptools]
+include-package-data = false
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["uisr*", "pse_streaming*", "model*", "utils*", "experiments.section_4_1.runners"]
+exclude = ["*.__pycache__*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+uisr = ["data/*.yaml", "data/masks/*.npy"]
+
+

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it."
+title: "UISR"
+authors:
+  - family-names: Li
+    given-names: Ziting
+version: 1.0.0
+license: MIT
+type: software
